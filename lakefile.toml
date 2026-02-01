@@ -1,0 +1,7 @@
+name = "lean4-discrete-arithmetic"
+version = "0.1.0"
+keywords = ["math"]
+
+[[lean_lib]]
+name = "DiscreteArithmetic"
+srcDir = "."

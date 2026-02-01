@@ -1,0 +1,28 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["5b83ca163b942992.olean"],
+  "i": "c860e402f6ad4917.ilean",
+  "c": "25b8d7631e35e9f5.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/home/wattie/lean4-discrete-arithmetic/.lake/build/lib/lean /home/wattie/.elan/toolchains/leanprover--lean4---v4.27.0/bin/lean /home/wattie/lean4-discrete-arithmetic/DiscreteArithmetic/Basic.lean -o /home/wattie/lean4-discrete-arithmetic/.lake/build/lib/lean/DiscreteArithmetic/Basic.olean -i /home/wattie/lean4-discrete-arithmetic/.lake/build/lib/lean/DiscreteArithmetic/Basic.ilean -c /home/wattie/lean4-discrete-arithmetic/.lake/build/ir/DiscreteArithmetic/Basic.c --setup /home/wattie/lean4-discrete-arithmetic/.lake/build/ir/DiscreteArithmetic/Basic.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["DiscreteArithmetic.Basic:deps",
+   [["deps",
+     [["«lean4-discrete-arithmetic»/DiscreteArithmetic:extraDep",
+       [["@«lean4-discrete-arithmetic»:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.27.0, commit db93fe1608548721853390a10cd40580fe7d22ae",
+   "9a2be90fd35343e5"],
+  ["/home/wattie/lean4-discrete-arithmetic/DiscreteArithmetic/Basic.lean",
+   "afcaf5774e62acea"],
+  ["options", "00000000000006bb"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "d4e6b31a23701c40"}

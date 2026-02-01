@@ -1,0 +1,7 @@
+{"plugins": [],
+ "package": "lean4-discrete-arithmetic",
+ "options": {},
+ "name": "DiscreteArithmetic.Basic",
+ "isModule": false,
+ "importArts": {},
+ "dynlibs": []}
